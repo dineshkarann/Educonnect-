@@ -1,0 +1,6 @@
+- [x] Add translations dictionary for English and Punjabi in chatbot.py
+- [x] Add /set_language/<lang> route to set language in session
+- [x] Modify home route to pass translations based on selected language
+- [x] Update templates/index.html to use translation variables and add language toggle switch in navbar
+- [ ] Test language toggle on homepage
+- [ ] Extend translations and toggle to other templates if needed
